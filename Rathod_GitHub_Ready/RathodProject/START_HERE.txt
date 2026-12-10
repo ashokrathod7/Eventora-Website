@@ -1,0 +1,18 @@
+EVENTORA - HOW TO RUN (Windows)
+================================
+1. Extract this ZIP (right click -> Extract All). Do NOT run from inside the ZIP.
+2. Double-click  run.bat   (that's all - the browser opens by itself)
+   - First time only: it installs packages (internet needed, ~1 minute).
+   - Next times: starts in 2-3 seconds.
+3. Keep the black window open while using the website.
+
+Admin login : rathodashok0103@gmail.com   /   Admin@12345
+User        : click "Sign Up" on the website and register.
+
+Demo events: Event 1 and Event 2 cost Rs.10. Put your own Razorpay Payment Link
+(Rs.10) in  Admin -> Manage Events -> edit event -> Payment Link.
+
+If the page says "refused to connect": the black window was closed or shows an error.
+Close it and double-click run.bat again.
+
+See PROJECT_STRUCTURE.md for the file-by-file explanation.

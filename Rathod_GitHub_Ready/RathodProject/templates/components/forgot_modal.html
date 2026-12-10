@@ -1,0 +1,14 @@
+<div class="modal-overlay" id="forgotModal">
+<div class="modal-box">
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:28px">
+<h3 style="font-family:'Space Grotesk';font-weight:700;font-size:24px">Reset Password</h3>
+<button onclick="closeModal('forgotModal')" style="background:none;border:none;color:var(--fg-muted);font-size:20px;cursor:pointer"><i class="fas fa-xmark"></i></button>
+</div>
+<div style="display:flex;flex-direction:column;gap:16px">
+<p style="color:var(--fg-muted);font-size:14px">Enter your registered email and mobile number to verify it's really you.</p>
+<div><label style="font-size:13px;font-weight:600;color:var(--fg-muted);display:block;margin-bottom:6px">Email</label><input class="input-field" id="forgotEmail" placeholder="you@example.com" type="email"/></div>
+<div><label style="font-size:13px;font-weight:600;color:var(--fg-muted);display:block;margin-bottom:6px">Registered Mobile Number</label><input class="input-field" id="forgotPhone" placeholder="10-digit mobile number" type="tel" maxlength="14"/></div>
+<button class="btn-primary" onclick="handleForgot()" style="width:100%;justify-content:center"><i class="fas fa-paper-plane"></i> Verify &amp; Reset Password</button>
+</div>
+</div>
+</div>
